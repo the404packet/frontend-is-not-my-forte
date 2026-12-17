@@ -101,6 +101,7 @@ If you are a copyright owner and would like a link removed, please open an issue
 | [SVGL](https://svgl.app/) | Open-source library of brand/company SVG logos with an API |
 | [unDraw](https://undraw.co/) | Free, customizable open-source illustrations |
 | [Iconify](https://iconify.design/) | Unified framework aggregating 200k+ icons from 150+ sets |
+| [FREPNG](https://frepng.com/) | Free transparent PNG graphics for web projects, including Bangla typography and Bengali calligraphy |
 
 [⬆ back to index](#-index)
 
