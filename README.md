@@ -138,6 +138,7 @@ If you are a copyright owner and would like a link removed, please open an issue
 | [D3.js](https://d3js.org/) | Low-level JS library for data-driven document manipulation & custom charts |
 | [Recharts](https://recharts.org/) | Composable charting library built on React and D3 |
 | [Shaders](https://shaders.com/) | Component library for production-ready WebGPU shader effects (React, Vue, Svelte, Solid, JS); free core, paid pro tiers |
+| [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | Draw volumetric clouds and lightning on a canvas with WebGPU and inspect the WGSL behind each effect |
 
 [⬆ back to index](#-index)
 
