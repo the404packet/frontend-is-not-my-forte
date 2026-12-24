@@ -222,6 +222,7 @@ If you are a copyright owner and would like a link removed, please open an issue
 | [LS.Graphics](https://www.ls.graphics/) | Premium mockups, UI/UX tools, and vector illustration/scene sets (mostly paid) |
 | [ContentCore](https://contentcore.xyz/) | Fast in-browser tool for creating and exporting motion content (images/video) from keyframe templates |
 | [Handz Free](https://www.handz.design/free/) | 900 PNG illustrations of 3D hand gestures and two rigged Blender hands |
+| [PixelArtHive](https://pixelarthive.com/) | Free browser-local tool to convert images to pixel art and upscale pixel art sprites |
 
 [⬆ back to index](#-index)
 
